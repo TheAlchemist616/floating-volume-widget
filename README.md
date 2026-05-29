@@ -4,6 +4,8 @@ A frameless, always-on-top per-app volume mixer for Windows 10/11. Drag it
 anywhere on your desktop and control the master device plus every app that's
 currently playing audio — from one tidy little panel.
 
+**[⬇ Download the latest VolumeWidget.exe](https://github.com/TheAlchemist616/floating-volume-widget/releases/latest)** — no install, no Python needed.
+
 ![widget](app_volume_widget.ico)
 
 ## Features
